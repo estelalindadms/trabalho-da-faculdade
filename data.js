@@ -279,7 +279,7 @@ window.RECIFE_DATA = {
       "license": "Direitos da pessoa autora",
       "modifications": "Versão redimensionada e comprimida para a web. Enquadramento completo e tratamento fornecido preservados. O botão do Recife Vivo revela o tratamento original: fotografias em cor e registros em preto e branco.",
       "title": "Um lugar para descansar",
-      "caption": "Junto à vitrine, uma pessoa se senta no chão. Onde pode descansar quem precisa parar pelo caminho? A Prefeitura precisa planejar bancos à sombra para quem passa horas nas ruas do Centro.",
+      "caption": "Junto à vitrine, uma pessoa está sentada no chão da calçada. Onde quem precisa fazer uma pausa encontra um lugar seguro para descansar no Centro? O ensaio cobra da Prefeitura do Recife espaços de descanso e, para as pessoas em situação de rua, acesso contínuo a acolhimento, assistência social e moradia.",
       "alt": "Pessoa sentada na calçada com os joelhos recolhidos, ao lado de uma sacola, junto à parede e à vitrine de uma loja.",
       "location": "Centro do Recife",
       "locationConfidence": "A confirmar",
