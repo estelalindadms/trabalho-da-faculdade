@@ -409,6 +409,38 @@ body.vhs-open {
   object-fit: contain;
 }
 
+.vhs-feedback {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: .7rem;
+  padding: 1rem;
+  background: #0c0e0bde;
+  color: #f7f0dd;
+  text-align: center;
+  pointer-events: none;
+}
+
+.vhs-feedback p {
+  flex-basis: 100%;
+  font-size: calc(1rem * var(--reading-scale, 1));
+}
+
+.vhs-feedback button {
+  min-height: 44px;
+  padding: .45rem .85rem;
+  border: 1px solid #c1a561;
+  background: #2c3228;
+  color: #f7f0dd;
+  font-size: calc(.94rem * var(--reading-scale, 1));
+  cursor: pointer;
+  pointer-events: auto;
+}
+
 .vhs-loading:not([hidden]) {
   --vhs-insertion-duration: 5s;
   z-index: 1;

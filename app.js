@@ -92,11 +92,14 @@
       return partHeading + photoContent;
     }).join('');
     const closingLink = movement.alive
-      ? '<div class="alive-ending-links"><a href="#cordel">Ler o cordel <span aria-hidden="true">↓</span></a>' +
-        '<a href="#barreiras-acesso">O direito de permanecer no Recife <span aria-hidden="true">↗</span></a></div>'
+      ? '<a href="#cordel">Ler o cordel <span aria-hidden="true">↓</span></a>' +
+        '<a href="#barreiras-acesso">O direito de permanecer no Recife <span aria-hidden="true">↗</span></a>'
       : '<a href="#recife-vivo">Continuar para o Recife Vivo <span aria-hidden="true">↓</span></a>';
+    const closingSources = (movement.closingSources || []).map(source =>
+      '<a href="' + escape(source.url) + '">' + escape(source.label) + '</a>'
+    ).join('');
     const closing = movement.closing
-      ? '<div class="alive-ending"><p>' + escape(movement.closing) + '</p>' + closingLink + '</div>'
+      ? '<div class="alive-ending"><p>' + escape(movement.closing) + '</p><div class="alive-ending-links">' + closingLink + closingSources + '</div></div>'
       : '';
     const number = movement.number ? '<span class="movement-number">' + escape(movement.number) + '</span>' : '';
     return '<section class="movement" id="' + escape(movementId(movement, groupIndex)) + '" data-alive="' + (movement.alive || groupIndex === movements.length - 1) + '" aria-labelledby="movement-' + groupIndex + '">' +

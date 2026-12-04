@@ -10,13 +10,13 @@
   <link rel="stylesheet" href="styles.css?v=20261112-3">
   <link rel="stylesheet" href="enhancements.css?v=20261204-1">
   <link rel="stylesheet" href="accessibility.css?v=acessibilidade-4">
-  <script src="data.js?v=20261204-3" defer></script>
-  <script src="app.js?v=20261204-1" defer></script>
+  <script src="data.js?v=20261204-4" defer></script>
+  <script src="app.js?v=20261204-2" defer></script>
   <script src="cordel.js?v=20261203-1" defer></script>
   <script src="enhancements.js?v=20261204-1" defer></script>
   <script src="percurso.js?v=20261203-1" defer></script>
-  <link rel="stylesheet" href="vhs.css?v=6">
-  <script src="vhs.js?v=6" defer></script>
+  <link rel="stylesheet" href="vhs.css?v=7">
+  <script src="vhs.js?v=7" defer></script>
 </head>
 <body>
   <dialog id="cordel-entry" class="cordel-entry" aria-labelledby="cordel-entry-title" aria-describedby="cordel-entry-description">
@@ -210,7 +210,7 @@
               </span>
               <span class="vhs-deck"><span class="vhs-slot"></span><span class="vhs-display"></span><span class="vhs-deck-buttons"></span></span>
             </span>
-            <span class="vhs-launch-label"><span>Abrir a caixa VHS e assistir ao curta</span><span aria-hidden="true">▶</span></span>
+            <span class="vhs-launch-label"><span>Abrir a caixa VHS e assistir em 1080p</span><span aria-hidden="true">▶</span></span>
           </button>
           <p id="vhs-cover-description" hidden>A capa de O que ainda pulsa reúne fachadas do Recife, o mural de Luiz Gonzaga e cenas do Capibaribe. Na capa, lê-se: “O romantismo suicida dessa cidade. Um retrato de uma cidade deixada de lado, onde a vida insiste.”</p>
           <details class="vhs-direct" id="vhs-direct" open>
@@ -220,7 +220,7 @@
             </video>
           </details>
           <p class="film-access-note">O curta tem legendas em português na própria imagem.</p>
-          <p><a class="download-link" href="https://github.com/estelalindadms/trabalho-da-faculdade/releases/download/documentario-original/o-que-ainda-pulsa-original.mp4">Baixar o filme original em 1080p (1,96 GB)</a></p>
+          <p><a class="download-link" id="film-original" href="https://github.com/estelalindadms/trabalho-da-faculdade/releases/download/documentario-original/o-que-ainda-pulsa-original.mp4">Baixar o filme original em 1080p (1,96 GB)</a></p>
           <div id="film-transcript" hidden></div>
         </section><a class="download-link" href="assets/roteiro-a3.txt" download>Baixar o roteiro inicial do projeto <span aria-hidden="true">↓</span></a></div>
     </section>
@@ -243,7 +243,7 @@
         </article>
         <article>
           <h3>Das duas saídas aos três Recifes</h3>
-          <p>Na montagem, fotos dos dois dias foram reunidas por assunto. <a href="#capitulo-0">Recife Sujo</a> abre com o desgaste das ruas e das fachadas. <a href="#recife-esquecido">Recife Esquecido</a> acompanha quem passa e faz uma pausa no Centro. <a href="#recife-vivo">Recife Vivo</a> reúne o trabalho, o cinema, o cordel e os encontros até a chegada ao rio.</p>
+          <p>Na montagem, fotos dos dois dias foram reunidas por assunto. <a href="#capitulo-0">Recife Sujo</a> abre com o desgaste das ruas e das fachadas. <a href="#recife-esquecido">Recife Esquecido</a> cobra da Prefeitura cuidado com quem depende das ruas do Centro. <a href="#recife-vivo">Recife Vivo</a> reúne o trabalho, o cinema, o cordel e os encontros até a chegada ao rio.</p>
           <small>A autoria e a data de cada fotografia aparecem na legenda e nos <a href="#creditos">créditos do ensaio</a>.</small>
         </article>
       </div>
@@ -271,7 +271,13 @@
       <div class="vhs-loading" id="vhs-loading" hidden>
         <p role="status">Preparando a fita…</p>
       </div>
-      <div class="vhs-screen" id="vhs-screen" hidden></div>
+      <div class="vhs-screen" id="vhs-screen" hidden>
+        <div class="vhs-feedback" id="vhs-feedback" hidden>
+          <p id="vhs-feedback-text" role="status"></p>
+          <button type="button" id="vhs-play" hidden>Reproduzir</button>
+          <button type="button" id="vhs-light" hidden>Usar versão leve (540p)</button>
+        </div>
+      </div>
     </div>
   </dialog>
   <dialog id="photo-dialog" aria-labelledby="lightbox-title" aria-describedby="photo-instructions">

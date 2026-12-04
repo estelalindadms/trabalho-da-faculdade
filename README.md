@@ -40,7 +40,7 @@ O refinamento visual e os controles de acesso estão em `enhancements.css` e `en
 
 ## Curta documental
 
-O que ainda pulsa tem 17 minutos e está em `assets/o-que-ainda-pulsa.mp4`. O VHS abre o mesmo arquivo do reprodutor da página. O roteiro inicial está em `assets/roteiro-a3.txt`.
+O que ainda pulsa tem 17 minutos. O VHS reproduz o MP4 original em 1080p a partir do GitHub Releases. A versão leve em `assets/o-que-ainda-pulsa.mp4` fica disponível no reprodutor da página e como alternativa em caso de demora ou erro. O roteiro inicial está em `assets/roteiro-a3.txt`.
 
 O site também oferece o [MP4 original em 1080p](https://github.com/estelalindadms/trabalho-da-faculdade/releases/tag/documentario-original), publicado em GitHub Releases.
 

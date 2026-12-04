@@ -261,12 +261,12 @@ window.RECIFE_DATA = {
       "license": "Direitos da pessoa autora",
       "modifications": "Versão redimensionada e comprimida para a web. Enquadramento completo e tratamento fornecido preservados. O botão do Recife Vivo revela o tratamento original: fotografias em cor e registros em preto e branco.",
       "title": "Passos sob o concreto",
-      "caption": "A marquise alonga o caminho de duas pessoas diante das portas metálicas. A sombra que acompanha seus passos mostra o que uma fachada pode oferecer a quem anda pelo Centro.",
+      "caption": "A marquise dá sombra a quem passa diante das portas fechadas. A Prefeitura do Recife precisa garantir calçadas acessíveis e trechos de sombra ao longo dos caminhos a pé.",
       "alt": "Duas pessoas, vistas de costas, caminham sob uma marquise comprida. Portas metálicas fechadas e inscrições nas paredes acompanham a calçada.",
       "location": "Centro do Recife",
       "locationConfidence": "Provável",
       "locationSourceUrl": "https://www.locaisdobrasil.com.br/encontre/lanches/recife-pe/acai-da-duda/632b13e5a00b5f5ee7b3784e",
-      "placeReading": "A marquise oferece um trecho coberto ao longo da calçada. A cena permite observar como a largura da passagem e a proteção contra o sol e a chuva influenciam os trajetos a pé pelo Centro."
+      "placeReading": "Uma marquise protege o trecho diante da fachada. Um percurso acessível depende de passeios que se conectem, com passagem livre e travessias seguras."
     },
     {
       "originalFile": "DSC05917.jpg",
@@ -279,12 +279,12 @@ window.RECIFE_DATA = {
       "license": "Direitos da pessoa autora",
       "modifications": "Versão redimensionada e comprimida para a web. Enquadramento completo e tratamento fornecido preservados. O botão do Recife Vivo revela o tratamento original: fotografias em cor e registros em preto e branco.",
       "title": "Um lugar para descansar",
-      "caption": "Junto à vitrine, a calçada é também um lugar de pausa. A cena pede uma pergunta concreta: onde quem percorre o Centro pode se sentar e descansar?",
+      "caption": "Junto à vitrine, uma pessoa se senta no chão. Onde pode descansar quem precisa parar pelo caminho? A Prefeitura precisa planejar bancos à sombra para quem passa horas nas ruas do Centro.",
       "alt": "Pessoa sentada na calçada com os joelhos recolhidos, ao lado de uma sacola, junto à parede e à vitrine de uma loja.",
       "location": "Centro do Recife",
       "locationConfidence": "A confirmar",
       "locationSourceUrl": "",
-      "placeReading": "Bancos, sombra e espaços de permanência ajudam a fazer do Centro um lugar onde é possível caminhar e também descansar. A fotografia convida a observar onde essas condições estão disponíveis ao longo do percurso.",
+      "placeReading": "Quem precisa fazer uma pausa ao longo de um trajeto a pé precisa encontrar assentos e sombra. Distribuir esses lugares pelo Centro é uma escolha de planejamento.",
       "contextLink": "#barreiras-acesso",
       "contextLabel": "O direito de estar, circular e permanecer"
     },
@@ -292,7 +292,7 @@ window.RECIFE_DATA = {
       "src": "assets/autorais/DSC05662.jpg",
       "originalFile": "DSC05662.jpg",
       "title": "Um carrinho pelo Centro",
-      "caption": "O carrinho ocupa boa parte do beco de pedras. Acompanhá-lo com o olhar faz medir a rua pela largura da passagem e pelo esforço de quem conduz a carga.",
+      "caption": "No beco de pedras, o carrinho ocupa boa parte da passagem. O piso e a largura da rua pesam no trabalho de quem conduz a carga. A Prefeitura precisa ouvir quem trabalha ali ao planejar a manutenção e a circulação.",
       "alt": "Pessoa conduz um grande carrinho por um beco com calçamento de pedras, fachadas antigas e outras pessoas ao fundo.",
       "location": "Centro do Recife",
       "locationConfidence": "Provável",
@@ -951,9 +951,19 @@ window.RECIFE_DATA = {
     {
       "id": "recife-esquecido",
       "title": "Recife Esquecido",
-      "intro": "Duas pessoas passam sob uma marquise. Outra faz uma pausa junto à vitrine. Um carrinho atravessa o beco. Vistas juntas, as três cenas perguntam o que as ruas do Centro oferecem a quem precisa passar, parar ou trabalhar.",
+      "intro": "Duas pessoas seguem sob uma marquise. Outra se senta junto à vitrine. Um carrinho atravessa um beco de pedras. O ensaio vê nessas cenas a falta de compromisso da Prefeitura do Recife com quem depende das ruas do Centro para circular, descansar e trabalhar.",
       "photoCount": 3,
-      "closing": "Quem passa, descansa e trabalha nessas ruas já faz parte do Recife Vivo. É com essas pessoas que o percurso segue."
+      "closing": "O Plano Diretor prevê calçadas acessíveis e seguras. O Recentro instalou bancos em pontos do Centro. O compromisso da Prefeitura precisa aparecer no trajeto inteiro, com manutenção e escuta de quem usa a rua. Essas pessoas já fazem o Recife Vivo.",
+      "closingSources": [
+        {
+          "label": "Plano Diretor do Recife · calçadas e acessibilidade",
+          "url": "https://licenciamentounificado.recife.pe.gov.br/sites/default/files/2022-05/PDCR%20-%20LeiComplementar%20n%C2%BA%2002.2021_DO%20Recife%20058%20-24-04-2021-p%C3%A1ginas-4-1008%20%281%29.pdf#page=8"
+        },
+        {
+          "label": "Intervencentro · bancos na área central",
+          "url": "https://recentro.recife.pe.gov.br/intervencentro/"
+        }
+      ]
     },
     {
       "number": "V",
