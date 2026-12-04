@@ -33,11 +33,12 @@
     element.focus({preventScroll: true});
   }
 
-  function pause() {
+  function pause(syncMusic = false) {
     if (state !== 'running') return;
     cancelAnimationFrame(frame);
     routeState('paused');
-    status.textContent = 'Percurso pausado. Você pode navegar à mão ou retomar a rolagem.';
+    status.textContent = 'Percurso pausado. Você pode rolar a página ou retomar o percurso.';
+    if (syncMusic) document.dispatchEvent(new Event('recife:pause-route'));
   }
 
   function stopAtDestination(target) {
@@ -53,9 +54,7 @@
   }
 
   function scrollFrame(time) {
-    if (stage === 'before' && reveal.getAttribute('aria-pressed') === 'true') alternate.hidden = false;
-    const useAlternate = reveal.disabled || reveal.getAttribute('aria-pressed') === 'true';
-    const target = stage === 'before' ? (useAlternate ? alternate : reveal) : ending;
+    const target = stage === 'before' ? (alternate.hidden ? reveal : alternate) : ending;
     const offset = Math.min(180, window.innerHeight * 0.25);
     const destination = window.scrollY + target.getBoundingClientRect().top - offset;
     const step = 0.16 * Math.min(40, lastTime ? time - lastTime : 0);
@@ -70,14 +69,17 @@
     frame = requestAnimationFrame(scrollFrame);
   }
 
-  function resume() {
+  function resume(manualDestination) {
     if (motion.matches || document.body.classList.contains('reduce-motion')) {
-      routeState(stage === 'before' ? 'manual' : 'done');
-      jumpTo(stage === 'before' ? essay : aliveHeading);
+      routeState('manual');
+      status.textContent = 'A rolagem automática está desativada. Continue o percurso no seu ritmo.';
+      if (manualDestination) jumpTo(manualDestination);
+      else if (document.activeElement === toggle) essay.focus({preventScroll:true});
       return;
     }
     routeState('running');
     status.textContent = 'Rolagem do ensaio em andamento.';
+    toggle.focus({preventScroll:true});
     position = window.scrollY;
     lastTime = 0;
     frame = requestAnimationFrame(scrollFrame);
@@ -85,11 +87,12 @@
 
   function enterAlive() {
     if (stage !== 'before' || state === 'idle' || state === 'done') return;
+    const wasPaused = state === 'paused';
     cancelAnimationFrame(frame);
     stage = 'after';
-    alternate.hidden = !reveal.disabled;
     document.dispatchEvent(new Event('recife:enter-vivo'));
-    resume();
+    resume(aliveHeading);
+    if (wasPaused) document.dispatchEvent(new Event('recife:resume-route'));
   }
 
   aliveHeading.tabIndex = -1;
@@ -102,15 +105,16 @@
     jumpTo(essay);
     resume();
   });
-  reveal.addEventListener('click', enterAlive);
+  reveal.addEventListener('click', () => {
+    if (reveal.getAttribute('aria-pressed') === 'true') enterAlive();
+  });
   alternate.addEventListener('click', () => {
     if (state === 'idle' || state === 'done') jumpTo(aliveHeading);
     else enterAlive();
   });
   toggle.addEventListener('click', () => {
     if (state === 'running') {
-      pause();
-      document.dispatchEvent(new Event('recife:pause-route'));
+      pause(true);
     } else {
       resume();
       document.dispatchEvent(new Event('recife:resume-route'));
@@ -118,13 +122,17 @@
   });
   ['wheel', 'touchstart', 'pointerdown'].forEach(type => {
     window.addEventListener(type, event => {
-      if (event.target instanceof Element && event.target.closest('#route-toggle, #alive-reveal, #alive-continue, .sound-player')) return;
+      if (type !== 'wheel' && event.target instanceof Element &&
+          event.target.closest('#route-toggle, #alive-reveal, #alive-continue, .sound-player')) return;
       pause();
     }, {passive: true});
   });
   window.addEventListener('keydown', event => {
-    if (event.target === toggle && event.key === ' ') return;
-    if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', 'Escape', 'Tab', ' '].includes(event.key)) pause();
+    if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
+    if (event.key === ' ' && event.target instanceof Element &&
+        event.target.closest('button, input, select, textarea, summary')) return;
+    if (event.key === 'Escape') pause(true);
+    else if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', 'Tab', ' '].includes(event.key)) pause();
   });
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) pause();

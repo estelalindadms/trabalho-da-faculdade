@@ -45,6 +45,8 @@
   const frameNumber = document.querySelector('.hero-frame-number');
   if (frameNumber) frameNumber.textContent = String(candidates.indexOf(selected) + 1).padStart(2, '0');
 
+  const entryTitle = document.getElementById('cordel-entry-title');
+  const pageTitle = document.getElementById('titulo');
   const openButton = document.getElementById('cordel-open');
   const skipButton = document.getElementById('cordel-skip');
   const coverButton = document.getElementById('cordel-cover-open');
@@ -61,9 +63,9 @@
       finishOpening();
       return;
     }
-    if (openButton.disabled) return;
-    openButton.disabled = true;
-    coverButton.disabled = true;
+    if (entry.classList.contains('is-opening')) return;
+    openButton.setAttribute('aria-disabled', 'true');
+    coverButton.setAttribute('aria-disabled', 'true');
     entry.classList.add('is-opening');
     document.getElementById('cordel-cover-status').textContent = 'O cordel está abrindo.';
     openingTimer = setTimeout(finishOpening, 900);
@@ -71,24 +73,32 @@
   openButton.addEventListener('click', () => openCordel(true));
   coverButton.addEventListener('click', () => openCordel(true));
   skipButton.addEventListener('click', () => openCordel(false));
-  entry.addEventListener('cancel', event => {
-    event.preventDefault();
-    finishOpening();
-  });
   entry.addEventListener('close', () => {
     clearTimeout(openingTimer);
     document.body.classList.remove('cordel-lock');
     entry.classList.remove('is-opening');
-    openButton.disabled = false;
-    coverButton.disabled = false;
-    document.getElementById('essay-start').focus({preventScroll:true});
+    openButton.removeAttribute('aria-disabled');
+    coverButton.removeAttribute('aria-disabled');
+    const destination = location.hash && location.hash !== '#inicio'
+      ? document.getElementById(location.hash.slice(1))
+      : null;
+    const focusTarget = destination || pageTitle;
+    if (focusTarget) {
+      if (!focusTarget.matches('a[href], button, input, select, textarea, [tabindex]')) focusTarget.tabIndex = -1;
+      if (destination) destination.scrollIntoView({behavior:'instant'});
+      focusTarget.focus({preventScroll:true});
+    }
+  });
+  window.addEventListener('hashchange', () => {
+    if (location.hash && location.hash !== '#inicio' && document.getElementById(location.hash.slice(1))) finishOpening();
   });
 
   // A link to a section opens directly at its destination.
   if ((!location.hash || location.hash === '#inicio') && typeof entry.showModal === 'function') {
+    entryTitle.tabIndex = -1;
     entry.showModal();
     entry.scrollTop = 0;
-    coverButton.focus({preventScroll:true});
+    entryTitle.focus({preventScroll:true});
     document.body.classList.add('cordel-lock');
   }
 })();

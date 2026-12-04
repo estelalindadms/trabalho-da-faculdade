@@ -14,9 +14,10 @@
   const locationLabel = photo => photo.location || '';
   const movementId = (movement, index) => movement.id || (index === movements.length - 1 ? 'recife-vivo' : 'capitulo-' + index);
   function photoCredit(photo) {
-    const source = photo.sourceUrl ? '<a href="' + escape(photo.sourceUrl) + '" target="_blank" rel="noopener">Fonte original ↗</a>' : escape(photo.originalFile || 'Acervo autoral');
-    const rights = photo.licenseUrl ? '<a href="' + escape(photo.licenseUrl) + '" target="_blank" rel="noopener">' + escape(photo.license) + '</a>' : escape(photo.license);
-    const locationSource = photo.locationSourceUrl ? '<br><a href="' + escape(photo.locationSourceUrl) + '" target="_blank" rel="noopener">Referência para a localização ↗</a>' : '';
+    const newTab = '<span class="sr-only newtab-label"> (abre em nova aba)</span>';
+    const source = photo.sourceUrl ? '<a href="' + escape(photo.sourceUrl) + '" target="_blank" rel="noopener">Fonte original ↗' + newTab + '</a>' : escape(photo.originalFile || 'Acervo autoral');
+    const rights = photo.licenseUrl ? '<a href="' + escape(photo.licenseUrl) + '" target="_blank" rel="noopener">' + escape(photo.license) + newTab + '</a>' : escape(photo.license);
+    const locationSource = photo.locationSourceUrl ? '<br><a href="' + escape(photo.locationSourceUrl) + '" target="_blank" rel="noopener">Referência para a localização ↗' + newTab + '</a>' : '';
     return escape(photo.author) + ' · ' + escape(dateLabel(photo)) + '<br>' + escape(locationLabel(photo)) + locationSource + '<br>' + source + ' · ' + rights;
   }
   const chapterNav = document.getElementById('essay-chapters');
@@ -37,7 +38,7 @@
       : '';
     const classes = 'photo-card' + (photo.featured ? ' photo-card-featured' : '');
     return '<figure class="' + classes + '" style="--photo-ratio:' + (photo.width || 1600) + '/' + (photo.height || 1200) + '" id="' + figureId + '" tabindex="-1">' +
-      '<button class="photo-open" type="button" data-photo="' + index + '" aria-label="Abrir fotografia ' + pad(index + 1) + ': ' + escape(photo.title) + '">' +
+      '<button class="photo-open" type="button" data-photo="' + index + '" aria-label="Abrir fotografia ' + pad(index + 1) + ': ' + escape(photo.title) + '" aria-describedby="' + figureId + '-visual-description">' +
         '<img src="' + escape(photo.src) + '" alt="' + escape(photo.alt) + '" width="' + (photo.width || 1600) + '" height="' + (photo.height || 1200) + '" loading="lazy" decoding="async">' +
         '<span class="expand" aria-hidden="true">↗</span>' +
       '</button>' +
@@ -91,7 +92,8 @@
       return partHeading + photoContent;
     }).join('');
     const closingLink = movement.alive
-      ? '<a href="#barreiras-acesso">O direito de permanecer no Recife <span aria-hidden="true">↗</span></a>'
+      ? '<div class="alive-ending-links"><a href="#cordel">Ler o cordel <span aria-hidden="true">↓</span></a>' +
+        '<a href="#barreiras-acesso">O direito de permanecer no Recife <span aria-hidden="true">↗</span></a></div>'
       : '<a href="#recife-vivo">Continuar para o Recife Vivo <span aria-hidden="true">↓</span></a>';
     const closing = movement.closing
       ? '<div class="alive-ending"><p>' + escape(movement.closing) + '</p>' + closingLink + '</div>'
@@ -110,10 +112,12 @@
       return renderPhoto(photo, photoIndex, 'leitura-urbana-' + (index + 1));
     }).join('');
   }
-  document.getElementById('poem').innerHTML = poemMovements.map(movement => '<article class="poem-part"><span>' + escape(movement.number) + ' / ' + escape(movement.title) + '</span><div class="stanza">' + movement.stanza.map(line => '<p>' + escape(line) + '</p>').join('') + '</div></article>').join('');
+  document.getElementById('poem').innerHTML = poemMovements.map(movement => '<article class="poem-part"><span>' + escape(movement.number) + ' / ' + escape(movement.stanzaTitle || movement.title) + '</span><div class="stanza">' + movement.stanza.map(line => '<p>' + escape(line) + '</p>').join('') + '</div></article>').join('');
   document.getElementById('credits-list').innerHTML = photos.map(photo => '<li><strong>' + escape(photo.title) + '</strong><br>' + photoCredit(photo) + '<small>' + escape(photo.modifications) + '</small></li>').join('');
   const dialog = document.getElementById('photo-dialog');
   let currentPhoto = 0;
+  let photoOpener;
+  const photoTitle = document.getElementById('lightbox-title');
   function showPhoto(index) {
     stopPhotoReading();
     stopReading();
@@ -125,14 +129,21 @@
     image.src = photo.src;
     image.alt = photo.alt;
     document.getElementById('photo-counter').textContent = pad(currentPhoto + 1) + ' / ' + photos.length;
-    document.getElementById('lightbox-title').textContent = photo.title;
+    photoTitle.textContent = photo.title;
     document.getElementById('lightbox-description').textContent = photo.alt;
     document.getElementById('lightbox-caption').textContent = photo.caption;
     document.getElementById('lightbox-credit').innerHTML = photoCredit(photo);
     document.getElementById('photo-date-label').textContent = 'FOTOGRAFIA AUTORAL / ' + dateLabel(photo);
     document.getElementById('photo-announcement').textContent = 'Fotografia ' + (currentPhoto + 1) + ' de ' + photos.length + ': ' + photo.title + '.';
   }
-  document.querySelectorAll('.photo-open').forEach(button => button.addEventListener('click', () => { showPhoto(Number(button.dataset.photo)); dialog.showModal(); dialog.scrollTop = 0; }));
+  document.querySelectorAll('.photo-open').forEach(button => button.addEventListener('click', () => {
+    photoOpener = button;
+    showPhoto(Number(button.dataset.photo));
+    dialog.showModal();
+    document.body.classList.add('photo-dialog-open');
+    dialog.scrollTop = 0;
+    photoTitle.focus({preventScroll:true});
+  }));
   document.getElementById('photo-close').addEventListener('click', () => dialog.close());
   document.getElementById('photo-prev').addEventListener('click', () => showPhoto(currentPhoto - 1));
   document.getElementById('photo-next').addEventListener('click', () => showPhoto(currentPhoto + 1));
@@ -283,8 +294,12 @@
   });
   audio.addEventListener('error', () => playbackError('Não foi possível carregar esta faixa.'));
   audio.addEventListener('timeupdate', updateMusicTime);
+  const essayMusic = document.getElementById('essay-with-music');
+  document.getElementById('essay-sound-choice').hidden = false;
   document.getElementById('essay-start').addEventListener('click', event => {
-    if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) playMusic();
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (essayMusic.checked) playMusic();
+    else pauseMusic();
   });
   document.addEventListener('recife:enter-vivo', () => {
     enteringAlive = true;
@@ -355,7 +370,7 @@
     if (readingMusic.checked) startReadingMusic();
     else pauseMusic();
     synth.cancel();
-    const text = poemMovements.map(movement => movement.stanza.join('. ')).join('. ');
+    const text = poemMovements.map(movement => movement.stanza.join('\n')).join('\n\n');
     utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = 'pt-BR';
     utterance.rate = 0.83;
@@ -461,7 +476,13 @@
     photoSpeechStatus.textContent = photoReadingPaused ? 'Leitura da fotografia pausada.' : 'Leitura da fotografia retomada.';
   });
   photoSpeechStop.addEventListener('click', () => { stopPhotoReading(); photoSpeech.focus(); });
-  dialog.addEventListener('close', () => { stopPhotoReading(); pauseMusic(); });
+  dialog.addEventListener('close', () => {
+    stopPhotoReading();
+    pauseMusic();
+    document.body.classList.remove('photo-dialog-open');
+    if (photoOpener?.isConnected) photoOpener.focus({preventScroll:true});
+    photoOpener = null;
+  });
   if (!canSpeak) {
     photoSpeech.disabled = true;
     document.getElementById('photo-speech-note').textContent = 'A leitura em voz não está disponível neste navegador. A descrição visual e a leitura do projeto estão em texto, disponíveis ao leitor de tela.';

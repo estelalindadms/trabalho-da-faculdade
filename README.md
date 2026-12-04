@@ -1,6 +1,6 @@
 # O Recife sujo
 
-Um ensaio fotográfico e poético em 49 fotografias autorais, com linguagem gráfica inspirada na xilogravura, cinco sextilhas e três músicas de artistas pernambucanos.
+O percurso de Samico, Estela e André reúne 49 fotografias autorais, cinco sextilhas, três músicas de artistas pernambucanos e um curta documental. A linguagem gráfica se inspira na xilogravura.
 
 ## Editar a base
 
@@ -10,7 +10,7 @@ Um ensaio fotográfico e poético em 49 fotografias autorais, com linguagem grá
 - O visual e o tratamento monocromático na exibição estão em `styles.css`.
 - Os controles da galeria, a leitura automática e o áudio estão em `app.js`.
 
-O ensaio reúne 49 fotografias autorais: 29 de Samico e 20 de frança. São 31 imagens de 5 de novembro e 18 de 11 de novembro de 2026. As datas foram confirmadas pela autoria e prevalecem sobre o relógio incorreto da câmera do primeiro conjunto. As localizações pesquisadas e seus registros de verificação estão em `data.js` e `assets/credits.json`. Cada imagem conserva sua autoria e sua data nos créditos.
+O ensaio reúne 49 fotografias autorais: 29 de Samico e 20 de Estela. São 31 imagens de 5 de novembro e 18 de 11 de novembro de 2026. As datas foram confirmadas pela autoria e prevalecem sobre o relógio incorreto da câmera do primeiro conjunto. As localizações pesquisadas e seus registros de verificação estão em `data.js` e `assets/credits.json`. Cada imagem conserva sua autoria e sua data nos créditos.
 
 Os primeiros capítulos recebem apresentação monocromática somente na exibição. O Recife Vivo reúne 32 fotografias: 31 coloridas e a fachada do Trianon em preto e branco. O botão Devolver a cor revela o tratamento original, sem colorizar os registros monocromáticos. A DSC05662, também em preto e branco, integra o interlúdio Recife Esquecido. A galeria ampliada usa as versões web no tratamento fornecido; algumas imagens originais podem já ser monocromáticas. As fotografias não são xilogravuras artesanais.
 
@@ -34,15 +34,15 @@ Os créditos e direitos das fotos estão em `assets/credits.json` e no próprio 
 
 ## Recife vivo e identidade visual
 
-O quinto movimento reúne 32 fotografias, organizadas em sete passagens: trabalho e comércio, histórias em circulação, criação, convivência, pontes, mangue e barcos. O percurso parte das frestas e do desgaste, atravessa permanência, memória e arte, e termina na água em atividade. A ordem constrói uma narrativa visual do Recife sujo ao Recife vivo. O texto e a sextilha aproximam a sobrevivência da cidade do direito de permanecer. O botão Devolver a cor revela o tratamento original das fotos do Recife Vivo; permite rever a apresentação em preto e branco. A fachada do Trianon e o registro de acervo mantêm a monocromia. A preferência Cores originais dispensa essa transição. A linha-matriz que atravessa um rio, forma uma ponte e se ramifica foi desenhada especialmente para esta base em `assets/linha-matriz.svg`. O cartaz do curta também é um desenho original em SVG, em `assets/curta-poster.svg`.
+O quinto movimento reúne 32 fotografias, organizadas em sete passagens: trabalho e comércio, histórias em circulação, criação, convivência, pontes, mangue e barcos. O percurso parte das frestas e do desgaste, atravessa permanência, memória e arte, e termina na água em atividade. A ordem constrói uma narrativa visual do Recife sujo ao Recife vivo. O texto e a sextilha aproximam a sobrevivência da cidade do direito de permanecer. O botão Devolver a cor revela o tratamento original das fotos do Recife Vivo; permite rever a apresentação em preto e branco. A fachada do Trianon e o registro de acervo mantêm a monocromia. A preferência Cores originais dispensa essa transição. A linha-matriz que atravessa um rio, forma uma ponte e se ramifica foi desenhada especialmente para esta base em `assets/linha-matriz.svg`. A capa original de O que ainda pulsa aparece na caixa do VHS e no reprodutor do curta.
 
 O refinamento visual e os controles de acesso estão em `enhancements.css` e `enhancements.js`. O painel oferece texto maior, contraste reforçado, retirada de texturas, redução de movimento, cores originais e fonte simples. As preferências são salvas somente no navegador. A leitura tem controles de pausa, retomada e parada.
 
-## Espaço para o curta
+## Curta documental
 
-O curta está em produção. A seção inclui o trailer fornecido, em `assets/trailer-o-que-ainda-pulsa.mp4`. O roteiro e as propostas de produção própria estão em `assets/roteiro-a3.txt` e no site.
+O que ainda pulsa tem 17 minutos e está em `assets/o-que-ainda-pulsa.mp4`. O VHS abre o mesmo arquivo do reprodutor da página. O roteiro inicial está em `assets/roteiro-a3.txt`.
 
-Para publicar o filme, preencha os campos `shortFilm` em `data.js`: `src` para o MP4, `captionsSrc` para as legendas WebVTT finais, `transcript` para a transcrição real e `audioDescriptionSrc` para uma versão do vídeo com audiodescrição. Os recursos só aparecem quando seus respectivos campos são preenchidos. Use caminhos de arquivos reais, colocados dentro de `assets/`.
+Para trocar o filme, atualize o arquivo no reprodutor de `index.html` e o campo `shortFilm.src` em `data.js`. É possível indicar recursos adicionais em `captionsSrc`, `transcript`, `audioDescriptionSrc` e `signLanguageSrc`.
 ## GitHub Pages
 
 Esta cópia contém o site diretamente na raiz do repositório e usa caminhos relativos, compatíveis com uma publicação de projeto em GitHub Pages.
@@ -83,7 +83,7 @@ A seleção reúne 49 fotografias do acervo do projeto. O Recife Sujo reúne 14 
 
 As fotografias semelhantes foram comparadas pelo enquadramento, pelo gesto e pela função na narrativa. A galeria preserva DSC05914 para a passagem sob a marquise, DSC05867 para a frente do rio, DSC05879 para a banca de frutas e DSC05923 para a convivência entre edifícios. DSC05915, DSC05872, DSC05880, DSC05883, DSC05926 e DSC05754 ficam em reserva.
 
-Na loja de discos, DSC05896 mantém o plano amplo do trabalho e do acervo, com crédito corrigido para frança conforme a informação mais recente da autoria. DSC05906 acrescenta o retrato de encontro. DSC05898 e DSC05908 ficam em reserva.
+Na loja de discos, DSC05896 mantém o plano amplo do trabalho e do acervo, com crédito corrigido para Estela conforme a informação mais recente da autoria. DSC05906 acrescenta o retrato de encontro. DSC05898 e DSC05908 ficam em reserva.
 
 No rio, DSC05934 reúne a ponte, a pessoa com a rede e os remadores. DSC05942 complementa a cena com o barco lateral e fecha o percurso. DSC05935, DSC05936, DSC05937, DSC05937-2, DSC05938 e DSC05944 ficam em reserva por repetição de função ou por desviar o olhar do encerramento escolhido. A seleção de reserva conserva os registros para outras montagens do projeto.
 
@@ -91,11 +91,11 @@ A identificação dos locais distingue evidências visuais, referências pesquis
 
 ## Revisão de autoria, leitura e cor
 
-O crédito Samir foi atualizado para Samico por orientação do projeto. Samico é a assinatura fotográfica informada, sem associação presumida ao gravador Gilvan Samico. Os 20 créditos de frança e o crédito histórico de Mário de Carvalho permanecem.
+O crédito Samir foi atualizado para Samico por orientação do projeto. Samico é a assinatura fotográfica informada, sem associação presumida ao gravador Gilvan Samico. Os 20 créditos de Estela e o crédito histórico de Mário de Carvalho permanecem.
 
 Seu João foi identificado pela autoria nas fotografias DSC05896 e DSC05906. As duas imagens recebem apresentação ampliada em toda a largura da galeria. A identificação não se estende a outras pessoas fotografadas.
 
-As cinco sextilhas são versos originais do projeto. O cordel reúne a xilogravura de J. Borges, as fotografias de Samico, frança e Mário de Carvalho, o manguebeat de Chico Science e Nação Zumbi, as estações de Reginaldo Rossi, a Rua da União de Manuel Bandeira, o cinema de Kleber Mendonça Filho, a rabeca de Antônio Nóbrega, o baião de Luiz Gonzaga e o rio de João Cabral de Melo Neto. As referências e os créditos estão no site.
+As cinco sextilhas são versos originais do projeto. O cordel acompanha o corte de luz no reboco, o carrinho do Recife Esquecido, as mãos que mantêm o cinema e a música em circulação e o trabalho dentro da canoa. O fim do ensaio fotográfico convida a ler o poema. As referências artísticas estão comentadas ao lado dos versos no site e na leitura em texto.
 
 Os textos de apresentação, os cinco movimentos e as 47 legendas foram desenvolvidos. As legendas de localização exibem o recorte geográfico sustentado; os dados de confiança permanecem no arquivo para pesquisa, sem rótulos de identificação pendente na experiência de leitura.
 
@@ -103,8 +103,19 @@ Os textos de apresentação, os cinco movimentos e as 47 legendas foram desenvol
 
 Cada fotografia tem uma descrição visual em texto, separada da interpretação poética. Na ampliação, a leitura automática opcional reúne descrição, interpretação e crédito, com pausa e parada dentro da janela; interrompe ao trocar ou fechar e pausa a música. O poema continua integralmente em texto, e é possível retirar a trilha da leitura por voz. A voz depende do suporte do navegador e não substitui um leitor de tela.
 
-leitura.html oferece uma página estática, linear e sem imagens, com os 49 registros descritos, poema, memória do cinema e seção de gentrificação. A leitura e os controles nativos de áudio funcionam sem JavaScript. Cada Recife tem uma faixa opcional, 13 dB abaixo do arquivo usado na galeria, sem reprodução automática. Com JavaScript, iniciar outra faixa pausa a anterior. assets/percurso-em-texto.txt oferece o mesmo percurso em texto simples para download. O site explica a função da trilha instrumental, sem informação exclusiva no áudio.
+A capa do cordel e os atalhos do ensaio oferecem um acesso direto ao painel de acessibilidade em `leitura.html#acessibilidade-percurso`. A página reúne os 49 registros descritos, o cordel, a memória do cinema e a pesquisa sobre gentrificação. O painel salva preferências de texto maior, alto contraste, espaçamento e fotos opcionais neste navegador. A narração permite escolher e experimentar as vozes em português disponíveis no dispositivo, além de selecionar o capítulo, ajustar a velocidade, pausar, retomar, avançar e parar. O painel também orienta a navegação com TalkBack, VoiceOver e teclado e permite restaurar os ajustes visuais. A leitura e os controles nativos de áudio funcionam sem JavaScript. Cada Recife tem uma faixa opcional, 13 dB abaixo do arquivo usado na galeria, sem reprodução automática. Com JavaScript, iniciar outra faixa pausa a anterior. assets/percurso-em-texto.txt oferece o mesmo percurso em texto simples para download. A página apresenta o papel das músicas com os créditos e os tempos dos trechos.
 
 A galeria anuncia número e título ao trocar de foto, direciona o foco ao título ao abrir e devolve o foco ao botão de origem ao fechar. O botão de cor usa estado pressionado, explicação e mensagem textual. Estes recursos passaram por verificações de estrutura e comportamento programático; não constituem uma certificação nem substituem teste com pessoas usuárias de leitores de tela.
 
-O curta ainda está em produção. Os campos de legendas, transcrição, audiodescrição e signLanguageSrc só exibem recursos quando existem arquivos reais correspondentes. A versão em Libras deve ser uma interpretação gravada da montagem final.
+As legendas em português fazem parte da imagem do documentário. Recursos adicionais aparecem junto ao reprodutor quando configurados com o conteúdo da montagem final.
+
+### Referências e escopo da acessibilidade
+
+O ensaio usa o eMAG e as WCAG 2.2 como referências. O painel aponta para as orientações do Governo Digital, a explicação da Iberdrola e o canal de relatos do repositório.
+
+- **Perceptível:** descrições das 49 fotos, legendas em português incorporadas à imagem do documentário, alto contraste e ajuste de texto.
+- **Operável:** atalhos para conteúdo e menu, foco visível, navegação por teclado, controles de áudio e de movimento e opção de entrar no percurso guiado sem música.
+- **Compreensível:** nomes de controles em português, seção de termos em linguagem direta, instruções faladas e ajuda sobre TalkBack e VoiceOver.
+- **Robusto:** títulos e regiões semânticos, controles nativos, notificações de estado e alternativa linear disponível sem JavaScript.
+
+O reprodutor tem controles nativos para o documentário, e as legendas em português aparecem na própria imagem.

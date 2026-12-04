@@ -48,7 +48,7 @@ window.RECIFE_DATA = {
       "src": "assets/autorais/DSC05682.jpg",
       "width": 1200,
       "height": 1600,
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "modifications": "Versão redimensionada e comprimida para a web. Enquadramento completo e tratamento fornecido preservados. O botão do Recife Vivo revela o tratamento original: fotografias em cor e registros em preto e branco."
     },
@@ -172,7 +172,7 @@ window.RECIFE_DATA = {
       "locationSourceUrl": "",
       "date": "2026-11-05",
       "dateSource": "Data informada pela autoria; relógio da câmera incorreto.",
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "width": 1600,
       "height": 1200,
@@ -191,7 +191,7 @@ window.RECIFE_DATA = {
       "src": "assets/autorais/DSC05689.jpg",
       "width": 1600,
       "height": 1200,
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "modifications": "Versão redimensionada e comprimida para a web. Enquadramento completo e tratamento fornecido preservados. O botão do Recife Vivo revela o tratamento original: fotografias em cor e registros em preto e branco.",
       "contextLink": "#gentrificacao",
@@ -210,7 +210,7 @@ window.RECIFE_DATA = {
       "src": "assets/autorais/DSC05813.jpg",
       "width": 1200,
       "height": 1600,
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "modifications": "Versão redimensionada e comprimida para a web. Enquadramento completo e tratamento fornecido preservados. O botão do Recife Vivo revela o tratamento original: fotografias em cor e registros em preto e branco.",
       "contextLink": "#gentrificacao",
@@ -229,7 +229,7 @@ window.RECIFE_DATA = {
       "src": "assets/autorais/DSC05768.jpg",
       "width": 1200,
       "height": 1600,
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "modifications": "Versão redimensionada e comprimida para a web. Enquadramento completo e tratamento fornecido preservados. O botão do Recife Vivo revela o tratamento original: fotografias em cor e registros em preto e branco."
     },
@@ -299,7 +299,7 @@ window.RECIFE_DATA = {
       "locationSourceUrl": "",
       "date": "2026-11-05",
       "dateSource": "Data informada pela autoria; relógio da câmera incorreto.",
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "width": 1200,
       "height": 1600,
@@ -319,7 +319,7 @@ window.RECIFE_DATA = {
       "locationSourceUrl": "",
       "date": "2026-11-05",
       "dateSource": "Data informada pela autoria; relógio da câmera incorreto.",
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "width": 1200,
       "height": 1600,
@@ -406,7 +406,7 @@ window.RECIFE_DATA = {
       "locationSourceUrl": "",
       "date": "2026-11-05",
       "dateSource": "Data informada pela autoria; relógio da câmera incorreto.",
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "width": 1200,
       "height": 1600,
@@ -425,7 +425,7 @@ window.RECIFE_DATA = {
       "src": "assets/autorais/DSC05670.jpg",
       "width": 1200,
       "height": 1600,
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "modifications": "Versão redimensionada e comprimida para a web. Enquadramento completo e tratamento fornecido preservados. O botão do Recife Vivo revela o tratamento original: fotografias em cor e registros em preto e branco."
     },
@@ -462,7 +462,7 @@ window.RECIFE_DATA = {
       "src": "assets/autorais/DSC05752.jpg",
       "width": 1200,
       "height": 1600,
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "modifications": "Versão redimensionada e comprimida para a web. Enquadramento completo e tratamento fornecido preservados. O botão do Recife Vivo revela o tratamento original: fotografias em cor e registros em preto e branco.",
       "contextLink": "#cinema-na-calcada",
@@ -491,7 +491,7 @@ window.RECIFE_DATA = {
       "width": 1600,
       "height": 1200,
       "src": "assets/autorais/DSC05896.jpg",
-      "author": "frança",
+      "author": "Estela",
       "date": "2026-11-11",
       "dateSource": "Data de captação confirmada pela pessoa usuária: 11 de novembro de 2026.",
       "license": "Direitos da pessoa autora",
@@ -512,7 +512,7 @@ window.RECIFE_DATA = {
       "src": "assets/autorais/DSC05906.jpg",
       "width": 1200,
       "height": 1600,
-      "author": "frança",
+      "author": "Estela",
       "date": "2026-11-11",
       "dateSource": "Data de captação confirmada pela pessoa usuária: 11 de novembro de 2026.",
       "license": "Direitos da pessoa autora",
@@ -558,7 +558,7 @@ window.RECIFE_DATA = {
       "src": "assets/autorais/DSC05707.jpg",
       "width": 1200,
       "height": 1600,
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "modifications": "Versão redimensionada e comprimida para a web. Enquadramento completo e tratamento fornecido preservados. O botão do Recife Vivo revela o tratamento original: fotografias em cor e registros em preto e branco."
     },
@@ -575,7 +575,7 @@ window.RECIFE_DATA = {
       "src": "assets/autorais/DSC05668.jpg",
       "width": 1200,
       "height": 1600,
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "modifications": "Versão redimensionada e comprimida para a web. Enquadramento completo e tratamento fornecido preservados. O botão do Recife Vivo revela o tratamento original: fotografias em cor e registros em preto e branco."
     },
@@ -592,7 +592,7 @@ window.RECIFE_DATA = {
       "src": "assets/autorais/DSC05738.jpg",
       "width": 1200,
       "height": 1600,
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "modifications": "Versão redimensionada e comprimida para a web. Enquadramento completo e tratamento fornecido preservados. O botão do Recife Vivo revela o tratamento original: fotografias em cor e registros em preto e branco."
     },
@@ -624,7 +624,7 @@ window.RECIFE_DATA = {
       "locationSourceUrl": "https://www2.recife.pe.gov.br/node/27568",
       "date": "2026-11-05",
       "dateSource": "Data informada pela autoria; relógio da câmera incorreto.",
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "width": 1200,
       "height": 1600,
@@ -641,7 +641,7 @@ window.RECIFE_DATA = {
       "locationSourceUrl": "https://www.waze.com/live-map/directions/br/pe/floricultura-pernambucana-imperatriz?to=place.ChIJ_Wxc3McYqwcRCDpAMYMtCU4",
       "date": "2026-11-05",
       "dateSource": "Data informada pela autoria; relógio da câmera incorreto.",
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "width": 1200,
       "height": 1600,
@@ -694,7 +694,7 @@ window.RECIFE_DATA = {
       "locationSourceUrl": "",
       "date": "2026-11-05",
       "dateSource": "Data informada pela autoria; relógio da câmera incorreto.",
-      "author": "frança",
+      "author": "Estela",
       "license": "Direitos da pessoa autora",
       "width": 1200,
       "height": 1600,
@@ -844,7 +844,7 @@ window.RECIFE_DATA = {
       "src": "assets/autorais/DSC05934.jpg",
       "width": 1200,
       "height": 1600,
-      "author": "frança",
+      "author": "Estela",
       "date": "2026-11-11",
       "dateSource": "Data de captação confirmada pela pessoa usuária: 11 de novembro de 2026.",
       "license": "Direitos da pessoa autora",
@@ -863,7 +863,7 @@ window.RECIFE_DATA = {
       "src": "assets/autorais/DSC05942.jpg",
       "width": 1600,
       "height": 1403,
-      "author": "frança",
+      "author": "Estela",
       "date": "2026-11-11",
       "dateSource": "Data de captação confirmada pela pessoa usuária: 11 de novembro de 2026.",
       "license": "Direitos da pessoa autora",
@@ -884,12 +884,12 @@ window.RECIFE_DATA = {
       "title": "A pele da rua",
       "intro": "Um facho de luz abre caminho entre paredes descascadas. A partir daí, o olhar sobe até as janelas, desce ao chão e acompanha o desgaste que faz parte de andar pelo Centro.",
       "stanza": [
-        "J. Borges talha a madeira,",
-        "Dá à sombra uma feição.",
-        "Samico mira o reboco,",
-        "frança enquadra o chão.",
-        "Da fresta se tira um verso",
-        "Pra rua caber na mão."
+        "A luz talha o reboco,",
+        "feito corte de impressão.",
+        "Na Calçada da Memória,",
+        "um rosto me olha do chão.",
+        "Abaixei pra ler o nome.",
+        "A rua mudou de feição."
       ],
       "photoCount": 8,
       "partLabel": "RECIFE SUJO",
@@ -911,12 +911,12 @@ window.RECIFE_DATA = {
       "title": "Quem pode permanecer?",
       "intro": "Da margem do Capibaribe às placas de emprego e empréstimo, estas fotos mostram despesas e possibilidades que dividem a mesma rua. Quem pode continuar morando ou trabalhando no Centro quando o custo de ficar sobe?",
       "stanza": [
-        "Chico canta entre motores,",
-        "A Nação faz o chão tremer.",
-        "Sobe o preço da morada,",
-        "Quem tem como se manter?",
-        "O camelô abre a banca,",
-        "Tem direito de viver."
+        "Um cartaz promete emprego,",
+        "outro, crédito ligeiro.",
+        "O asfalto marca o compasso,",
+        "cai moeda no tabuleiro.",
+        "A banca mal amanhece,",
+        "o aluguel chega primeiro."
       ],
       "photoCount": 4
     },
@@ -924,26 +924,26 @@ window.RECIFE_DATA = {
       "number": "III",
       "title": "A memória permanece",
       "intro": "Na Calçada da Memória, os rostos aparecem junto ao chão. No Monumento Tortura Nunca Mais, um corpo suspenso detém o olhar. São duas maneiras de inscrever na rua histórias que precisam ser lembradas.",
+      "stanzaTitle": "Recife Esquecido",
       "stanza": [
-        "Na Rua da União,",
-        "O tempo muda de lugar.",
-        "Bandeira escuta os passos,",
-        "Rossi canta a dor de amar.",
-        "Sob a sombra da marquise,",
-        "Quem tem banco pra sentar?"
+        "Na foto coube o carrinho,",
+        "coube o beco, coube o chão.",
+        "A pedra que dá textura",
+        "passa da roda pra mão.",
+        "Eu medi tudo no quadro.",
+        "Quem empurra mede o vão."
       ],
       "photoCount": 2
     },
     {
       "number": "IV",
       "title": "A arte circula",
-      "intro": "O cordel reúne música, fotografia e cinema na quarta sextilha.",
       "stanza": [
-        "Mário guardou a fachada,",
-        "Kleber guardou a sessão.",
-        "Nóbrega puxa a rabeca,",
-        "Seu João vira o bolachão.",
-        "O sebo abre sua porta,",
+        "No São Luiz, mão na letra.",
+        "Uma escada ergue a sessão.",
+        "Na foto do Trianon, a faixa.",
+        "Hoje, livros rente ao chão.",
+        "Seu João ajeita os discos.",
         "A arte muda de mão."
       ],
       "photoCount": 0
@@ -960,12 +960,12 @@ window.RECIFE_DATA = {
       "title": "Recife Vivo",
       "intro": "O Recife Vivo começa junto às bancas e aos sebos. Passa pela arte que ocupa fachadas e pelo tempo de uma conversa à mesa. Depois das pontes, chega ao Capibaribe, onde o trabalho segue entre redes e remos.",
       "stanza": [
-        "Cabral escuta o rio,",
-        "Rede lançada é profissão.",
-        "Nação Zumbi puxa o coco,",
-        "Gonzaga sopra o baião.",
-        "No Capibaribe, o remo",
-        "Leva a cor de mão em mão."
+        "Leio no casco vermelho",
+        "as letras a balançar:",
+        "“Até aqui nos ajudou o Senhor”.",
+        "Um corpo se dobra pra trabalhar.",
+        "Quando a canoa encostar,",
+        "quem tem margem pra ficar?"
       ],
       "alive": true,
       "photoCount": 32,
@@ -1006,18 +1006,18 @@ window.RECIFE_DATA = {
           "intro": "A rede, os remos e o motor marcam ritmos diferentes no mesmo trecho de rio. Na última imagem, a canoa já está de lado, pronta para seguir."
         }
       },
-      "closing": "Na última foto, o trabalho continua dentro da canoa. As cores do Recife Vivo acompanham quem sustenta a cidade todos os dias. Ter lugar nela passa por poder morar, trabalhar, descansar e criar onde a vida acontece."
+      "closing": "Na lateral da última canoa, lê-se “Até aqui nos ajudou o Senhor”. Dentro dela, o trabalho continua. O cordel retoma essa imagem para perguntar quem encontra lugar na cidade que ajuda a sustentar."
     }
   ],
   "shortFilm": {
     "title": "O que ainda pulsa",
-    "status": "Em produção",
-    "src": "",
+    "status": "Concluído",
+    "src": "assets/o-que-ainda-pulsa.mp4",
     "captionsSrc": "",
     "audioDescriptionSrc": "",
-    "poster": "assets/curta-poster.svg",
+    "poster": "assets/o-que-ainda-pulsa-capa.jpg",
     "transcript": "",
-    "description": "Proposta de curta de 90 segundos: das marcas da cidade ao gesto de criar, e do gesto à vida em circulação.",
+    "description": "Curta documental sobre quem trabalha, cria e guarda a memória do Recife.",
     "signLanguageSrc": ""
   },
   "coverPhotos": [
@@ -1053,7 +1053,7 @@ window.RECIFE_DATA = {
       "url": "https://recentro.recife.pe.gov.br/roteiro-dos-lugares-afetivos-dos-cinemas-de-rua-celebra-a-memoria-cinematografica-do-recife/",
       "label": "Conhecer a memória do Trianon · Recentro"
     },
-    "present": "Nas fotografias de Samico e frança, de 5 de novembro de 2026, DVDs, CDs e livros ocupam as bancas. A experiência de encontrar uma obra continua no gesto de procurar, conversar, escolher e levar consigo. A sala fechada entra na memória, enquanto outros espaços mantêm o contato cotidiano com os filmes.",
+    "present": "Nas fotografias de Samico e Estela, de 5 de novembro de 2026, DVDs, CDs e livros ocupam as bancas. A experiência de encontrar uma obra continua no gesto de procurar, conversar, escolher e levar consigo. A sala fechada entra na memória, enquanto outros espaços mantêm o contato cotidiano com os filmes.",
     "timeline": [
       {
         "date": "FIM DOS ANOS 1980 / INÍCIO DOS 1990",
