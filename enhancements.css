@@ -144,7 +144,7 @@ dialog :focus-visible,.cordel-section :focus-visible{outline:3px solid #f5d78d;o
 .urban-comparison>article{min-width:0;padding:30px}
 .urban-history{background:var(--ink);color:var(--paper);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--paper),6px 6px 0 var(--ink)}
 .urban-present{border:3px solid var(--ink);background:transparent}
-.urban-period,.urban-studies-grid article>span{font-size:calc(.82rem * var(--reading-scale));letter-spacing:1.1px;line-height:1.9}
+.urban-period,.urban-study-place{font-size:calc(.82rem * var(--reading-scale));letter-spacing:1.1px;line-height:1.9}
 .urban-comparison h3{font:700 calc(1.65rem * var(--reading-scale))/1.2 var(--serif);margin:17px 0}
 .urban-comparison p:not(.urban-period){font-size:calc(1rem * var(--reading-scale));line-height:1.9}
 .urban-comparison p+p{margin-top:16px}
@@ -164,18 +164,24 @@ dialog :focus-visible,.cordel-section :focus-visible{outline:3px solid #f5d78d;o
 .urban-studies-heading{max-width:700px}
 .urban-studies-heading h3{font:400 clamp(25px,2.8vw,36px)/1.25 var(--display);margin:15px 0}
 .urban-studies-heading>p:last-child{font-size:calc(1rem * var(--reading-scale));line-height:1.9;color:var(--muted)}
-.urban-studies-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:27px;margin-top:30px}
-.urban-studies-grid>article{min-width:0;border-top:3px solid var(--ink);padding-top:17px}
+.urban-studies-grid{display:grid;gap:28px;margin-top:30px}
+.urban-studies-grid>article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(18px,5vw,60px);border-top:2px solid var(--ink);padding-top:20px}
 .urban-studies-grid h4{font:700 calc(1.35rem * var(--reading-scale))/1.35 var(--serif);margin:13px 0}
-.urban-studies-grid article>p{font-size:calc(1rem * var(--reading-scale));line-height:1.9;color:var(--muted)}
-.urban-studies-grid .urban-source{color:var(--red)}
+.urban-study-author{font-size:calc(.86rem * var(--reading-scale));line-height:1.65;color:var(--muted)}
+.urban-study-body{max-width:72ch;font-size:calc(1rem * var(--reading-scale));line-height:1.85;color:var(--muted)}
+.urban-study-body p+p{margin-top:.85em}
+.urban-study-body a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.urban-study-references{margin-top:26px;border-top:1px solid var(--line)}
+.urban-study-references summary{min-height:44px;padding:.65rem 0;cursor:pointer;font-size:calc(.9rem * var(--reading-scale))}
+.urban-study-references ul{margin:0;padding-inline-start:1.25rem}
+.urban-study-references .urban-source{margin-top:0;color:var(--red)}
 .urban-section-foot{display:grid;grid-template-columns:1.3fr 1fr;gap:8%;border-top:1px solid var(--line);margin-top:35px;padding-top:22px}
 .urban-section-foot>p{font-size:calc(1rem * var(--reading-scale));line-height:1.9;color:var(--muted)}
 .urban-section-foot>div{display:flex;gap:8px 25px;flex-wrap:wrap;align-content:start}
 .urban-section-foot .urban-source{margin-top:0}
-@media(max-width:900px){.urban-interpretation{grid-template-columns:1fr 1fr}.urban-interpretation>.eyebrow{grid-column:1/-1}.urban-studies-grid{grid-template-columns:1fr;gap:26px}.urban-studies-grid>article{display:grid;grid-template-columns:.7fr 1.3fr;column-gap:27px}.urban-studies-grid article>span,.urban-studies-grid h4{grid-column:1}.urban-studies-grid article>p{grid-column:2;grid-row:1/span 2}.urban-studies-grid .urban-source{grid-column:1/-1}}
-@media(max-width:760px){.site-header nav{justify-content:flex-start;column-gap:20px}.urban-section{padding:43px 6%}.urban-section::before{margin-bottom:25px}.urban-section-heading{grid-template-columns:1fr;gap:23px}.urban-section h2{font-size:36px;letter-spacing:-.5px}.urban-section-intro{max-width:none}.urban-comparison{grid-template-columns:1fr;gap:27px}.urban-comparison>article{padding:23px}.urban-history blockquote{font-size:calc(1.7rem * var(--reading-scale))}.urban-interpretation{grid-template-columns:1fr;gap:20px;margin:34px 0;padding:24px 0}.urban-interpretation>.eyebrow{grid-column:auto}.urban-studies-heading h3{font-size:29px}.urban-studies-grid>article{display:block}.urban-section-foot{grid-template-columns:1fr;gap:18px}}
-@media print{.urban-section{padding:22px;border:1px solid #111}.urban-section::before,.urban-section .urban-source,.urban-ranking{display:none!important}.urban-comparison{grid-template-columns:1fr 1fr}.urban-history{color:#111;background:#fff;box-shadow:none}.urban-interpretation{grid-template-columns:1fr 2fr}.urban-studies-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){.urban-interpretation{grid-template-columns:1fr 1fr}.urban-interpretation>.eyebrow{grid-column:1/-1}}
+@media(max-width:760px){.site-header nav{justify-content:flex-start;column-gap:20px}.urban-section{padding:43px 6%}.urban-section::before{margin-bottom:25px}.urban-section-heading{grid-template-columns:1fr;gap:23px}.urban-section h2{font-size:36px;letter-spacing:-.5px}.urban-section-intro{max-width:none}.urban-comparison{grid-template-columns:1fr;gap:27px}.urban-comparison>article{padding:23px}.urban-history blockquote{font-size:calc(1.7rem * var(--reading-scale))}.urban-interpretation{grid-template-columns:1fr;gap:20px;margin:34px 0;padding:24px 0}.urban-interpretation>.eyebrow{grid-column:auto}.urban-studies-heading h3{font-size:29px}.urban-studies-grid>article{grid-template-columns:1fr;gap:12px}.urban-section-foot{grid-template-columns:1fr;gap:18px}}
+@media print{.urban-section{padding:22px;border:1px solid #111}.urban-section::before,.urban-section .urban-source,.urban-ranking{display:none!important}.urban-comparison{grid-template-columns:1fr 1fr}.urban-history{color:#111;background:#fff;box-shadow:none}.urban-interpretation{grid-template-columns:1fr 2fr}.urban-studies-grid>article{grid-template-columns:1fr;gap:8px;break-inside:avoid}}
 
 /* O acesso à cidade também passa pelo custo de permanecer nela. */
 .urban-access{border:2px solid var(--ink);padding:31px;margin-top:34px;scroll-margin-top:28px}
